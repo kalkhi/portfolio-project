@@ -59,7 +59,7 @@ const About = () => {
           <motion.div className="card" variants={fadeLeft} style={cardStyle}>
             <h4 style={{ color: "#a8dee9ff" }}>B.Tech (2020–2024)</h4>
             <p style={{ color: "white" }}>
-              Gitam University – ECE – CGPA: 7.3
+              Gitam University – ECE – CGPA: 8.0
             </p>
           </motion.div>
           <motion.div className="card" variants={fadeRight} style={cardStyle}>
